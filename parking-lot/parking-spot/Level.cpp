@@ -28,7 +28,7 @@ int Level::ParkVehicle(const Vehicle &vehicle, bool strictFit = true) {
             assigned = spots[i]->ParkVehicle(vehicle, strictFit);
         }
         catch (const Exception &e) {
-            // std::cerr << "Error while parking vehicle: " << vehicle->GetNumber() << " -> " << e.what() << std::endl;
+            std::cerr << "Error while parking vehicle: " << vehicle.GetNumber() << " -> " << e.what() << std::endl;
             assigned = false;
         }
 

@@ -18,27 +18,27 @@ class Exception : public std::exception {
         }
 };
 
-class SlotNotFreeException : Exception {
+class SlotNotFreeException : public Exception {
     public:
         SlotNotFreeException() : Exception("Slot already occupied !!!") {}
 };
 
-class VehicleNotSupportedException : Exception {
+class VehicleNotSupportedException : public Exception {
     public:
         VehicleNotSupportedException() : Exception("Vehicle is not supported !!!") {}
 };
 
-class InvalidParkingSpotException : Exception {
+class InvalidParkingSpotException : public Exception {
     public:
         InvalidParkingSpotException() : Exception("Invalid Parking spot !!!") {}
 };
 
-class SlotNotAvailableException : Exception {
+class SlotNotAvailableException : public Exception {
     public:
         SlotNotAvailableException() : Exception("No slot available in parking !!!") {}
 };
 
-class VehicleAlreadyParkedException : Exception {
+class VehicleAlreadyParkedException : public Exception {
     public:
         VehicleAlreadyParkedException() : Exception("Vehicle is already parked !!!") {}
 };
